@@ -8,11 +8,9 @@ vector<int> arr;
 void func(const int& a, const int& b) {
     if (a == 1) {
 
-        for (int i = 1; i <= N; i++) {
-            if (i % b == 0) {
-                arr[i] = !arr[i];
-            }
-        }       
+        for (int i = b; i <= N; i += b) {
+            arr[i] = !arr[i];
+        }
     }
     else {
         int l = b;
