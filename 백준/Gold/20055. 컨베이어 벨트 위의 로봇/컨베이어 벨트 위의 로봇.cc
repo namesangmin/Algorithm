@@ -97,8 +97,6 @@ int func() {
 }
 
 int main() {
-	ios_base::sync_with_stdio(0);
-	cin.tie(0);
 	input();
 	cout << func() << "\n";
 	return 0;
