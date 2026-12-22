@@ -74,12 +74,9 @@ bool check() {
 }
 
 int func() {
-	int ans = 0;
-	// 공식 ((arr[i] - 1 + 2*N) % 2*N)
-	
+	int ans = 0;	
 	int up = 0, down = N - 1;
 	int idx = 0;
-	int cnt = 0;
 	while (true) {
 		ans++;
 
